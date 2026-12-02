@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Keshin%20Ryandy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Consultant%20%C2%B7%20Data%20%26%20AI%20%C2%B7%20Business%20Automation&descAlignY=58&descSize=18" alt="Keshin Ryandy banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Keshin%20Ryandy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Consultant%20%C2%B7%20Data%20%C2%B7%20AI%20%C2%B7%20Business%20Automation&descAlignY=58&descSize=18" alt="Keshin Ryandy banner" width="100%"/>
 
 <a href="https://github.com/sinncryc">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1300&color=38BDF8&center=true&vCenter=true&width=640&lines=I+turn+business+problems+into+working+systems;Data+analytics+%26+visualization;AI+use+cases+%26+agentic+workflows;Process+automation+(Python%2C+RPA%2C+Power+Automate)" alt="Typing SVG"/>
@@ -58,12 +58,7 @@ Experience across the **Astra group**: PT Astra International Tbk, Toyota Astra 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sinncryc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sinncryc&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
-
 <img src="https://streak-stats.demolab.com?user=sinncryc&theme=tokyonight&hide_border=true" alt="streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sinncryc&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%"/>
 
 </div>
 
